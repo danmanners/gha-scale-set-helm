@@ -2,6 +2,22 @@ apiVersion: v1
 entries:
   gha-runner-scale-set:
   - apiVersion: v2
+    appVersion: 0.9.3
+    created: "2026-11-30T01:31:25.077097021Z"
+    description: A Helm chart for deploying an AutoScalingRunnerSet
+    digest: 047e7e692664bc01ccb3c2fd661a8757473227dcaab73a7d4a7eb28bdf3392cc
+    home: https://github.com/actions/actions-runner-controller
+    maintainers:
+    - name: actions
+      url: https://github.com/actions
+    name: gha-runner-scale-set
+    sources:
+    - https://github.com/actions/actions-runner-controller
+    type: application
+    urls:
+    - https://github.com/danmanners/gha-scale-set-helm/releases/download/gha-runner-scale-set-0.9.3/gha-runner-scale-set-0.9.3.tgz
+    version: 0.9.3
+  - apiVersion: v2
     appVersion: 0.9.0
     created: "2024-03-30T17:53:12.110539692Z"
     description: A Helm chart for deploying an AutoScalingRunnerSet
@@ -274,4 +290,4 @@ entries:
     urls:
     - https://github.com/danmanners/gha-scale-set-helm/releases/download/gha-runner-scale-set-controller-0.4.0/gha-runner-scale-set-controller-0.4.0.tgz
     version: 0.4.0
-generated: "2024-08-14T15:27:40.525858873Z"
+generated: "2026-11-30T01:31:25.077167773Z"
